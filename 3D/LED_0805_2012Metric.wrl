@@ -1,0 +1,13 @@
+#VRML V2.0 utf8
+# Chip LED, 2.0 x 1.25 mm. The green mark is on pin 1, the cathode.
+# In millimetres: the scale is for KiCad, where 1 in a VRML file is 2.54 mm.
+Transform {
+	scale 0.3937008 0.3937008 0.3937008
+	children [
+		Transform { translation 0 0 0.15 children Shape { appearance DEF BASE Appearance { material Material { diffuseColor 0.92 0.92 0.88 } } geometry Box { size 2 1.25 0.3 } } }  # base
+		Transform { translation 0 0 0.55 children Shape { appearance DEF LENS Appearance { material Material { diffuseColor 0.86 0.2 0.16 } } geometry Box { size 1.2 1.25 0.5 } } }  # lens
+		Transform { translation -0.855 0 0.16 children Shape { appearance DEF TIN Appearance { material Material { diffuseColor 0.78 0.78 0.76 } } geometry Box { size 0.31 0.8 0.32 } } }  # left end
+		Transform { translation 0.855 0 0.16 children Shape { appearance USE TIN geometry Box { size 0.31 0.8 0.32 } } }  # right end
+		Transform { translation -0.65 0 0.315 children Shape { appearance DEF MARK Appearance { material Material { diffuseColor 0.1 0.6 0.25 } } geometry Box { size 0.1 0.3 0.03 } } }  # mark
+	]
+}
