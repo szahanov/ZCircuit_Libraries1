@@ -1,0 +1,60 @@
+KiCad library files
+===================
+
+This notice applies to the files listed below.
+
+They come from, or are adapted from, the official KiCad libraries
+(https://www.kicad.org/libraries/), by the KiCad library contributors.
+These files have been modified from the KiCad originals, and any of them may be
+modified further.
+
+They are licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC-BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+with the KiCad libraries exception
+(https://www.kicad.org/libraries/license/):
+
+  To the extent that the creation of electronic designs that use 'Licensed
+  Material' can be considered to be 'Adapted Material', then the copyright
+  holder waives article 3 of the license with respect to these designs and
+  any generated files which use data provided as part of the 'Licensed
+  Material'.
+
+The files are provided without warranties, as described in the license.
+
+
+Files
+-----
+
+  CP_EIA-3528-21_Kemet-B.kicad_mod
+  CP_Elec_6.3x7.7.kicad_mod
+  CP_Radial_D5.0mm_P2.00mm.kicad_mod
+  C_0402_1005Metric.kicad_mod
+  C_0603_1608Metric.kicad_mod
+  C_0805_2012Metric.kicad_mod
+  C_1206_3216Metric.kicad_mod
+  Crystal_HC49-4H_Vertical.kicad_mod
+  Crystal_SMD_3225-4Pin_3.2x2.5mm.kicad_mod
+  D_DO-35_SOD27_P7.62mm_Horizontal.kicad_mod
+  D_DO-41_SOD81_P10.16mm_Horizontal.kicad_mod
+  D_SMA.kicad_mod
+  D_SMB.kicad_mod
+  D_SMC.kicad_mod
+  D_SOD-123.kicad_mod
+  Fuse_Littelfuse-NANO2-451_453.kicad_mod
+  LED_0603_1608Metric.kicad_mod
+  LED_D5.0mm.kicad_mod
+  L_Changjiang_FXL1040.kicad_mod
+  R_0402_1005Metric.kicad_mod
+  R_0603_1608Metric.kicad_mod
+  R_0805_2012Metric.kicad_mod
+  R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.kicad_mod
+  SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm.kicad_mod
+  SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias.kicad_mod
+  SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod
+  SOT-223-3_TabPin2.kicad_mod
+  SOT-23-5.kicad_mod
+  SOT-23.kicad_mod
+  TO-220-3_Vertical.kicad_mod
+  TO-92_Inline.kicad_mod

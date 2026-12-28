@@ -1,0 +1,73 @@
+KiCad library files
+===================
+
+This notice applies to the files listed below.
+
+They come from, or are adapted from, the official KiCad libraries
+(https://www.kicad.org/libraries/), by the KiCad library contributors.
+Most of these files have been modified from the KiCad originals, and any of them
+may be modified further.
+
+They are licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC-BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+with the KiCad libraries exception
+(https://www.kicad.org/libraries/license/):
+
+  To the extent that the creation of electronic designs that use 'Licensed
+  Material' can be considered to be 'Adapted Material', then the copyright
+  holder waives article 3 of the license with respect to these designs and
+  any generated files which use data provided as part of the 'Licensed
+  Material'.
+
+The files are provided without warranties, as described in the license.
+
+
+Files
+-----
+
+  0451005.MRL.kicad_sym
+  1N4007.kicad_sym
+  1N4148.kicad_sym
+  1N4148W.kicad_sym
+  1N5819.kicad_sym
+  2N3904.kicad_sym
+  2N7002.kicad_sym
+  AMS1117-3.3.kicad_sym
+  AO3400A.kicad_sym
+  AO3401A.kicad_sym
+  AO4421.kicad_sym
+  AP2112K-3.3.kicad_sym
+  BAT54S.kicad_sym
+  BC847.kicad_sym
+  BSS138.kicad_sym
+  BZT52C12.kicad_sym
+  C.kicad_sym
+  CP_100uF_6.3V_3528-21.kicad_sym
+  CP_47uF_63V_6.3x7.7.kicad_sym
+  C_100nF_100V_X7R_0805.kicad_sym
+  C_100nF_50V_X7R_0603.kicad_sym
+  C_2.2uF_100V_X7R_1206.kicad_sym
+  C_22uF_25V_X5R_1206.kicad_sym
+  C_Polarized.kicad_sym
+  Crystal.kicad_sym
+  Crystal_GND24.kicad_sym
+  FXL1040-150-M.kicad_sym
+  KT-0603R.kicad_sym
+  L7805.kicad_sym
+  LED.kicad_sym
+  LMR16030PDDAR.kicad_sym
+  MCP1700x-330xxTT.kicad_sym
+  MMBT3904.kicad_sym
+  MMBT3906.kicad_sym
+  R.kicad_sym
+  R_100k_0603.kicad_sym
+  R_120k_0603.kicad_sym
+  R_1k_0603.kicad_sym
+  R_33k_0603.kicad_sym
+  R_47k_0603.kicad_sym
+  R_8.2k_0603.kicad_sym
+  SMBJ36A.kicad_sym
+  SS14.kicad_sym
+  SS56C.kicad_sym

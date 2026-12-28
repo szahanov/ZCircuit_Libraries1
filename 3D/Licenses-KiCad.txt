@@ -1,0 +1,57 @@
+KiCad library files
+===================
+
+This notice applies to the files listed below.
+
+They come from, or are adapted from, the official KiCad libraries
+(https://www.kicad.org/libraries/), by the KiCad library contributors.
+Any of these files may have been modified from the KiCad originals.
+
+They are licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC-BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+with the KiCad libraries exception
+(https://www.kicad.org/libraries/license/):
+
+  To the extent that the creation of electronic designs that use 'Licensed
+  Material' can be considered to be 'Adapted Material', then the copyright
+  holder waives article 3 of the license with respect to these designs and
+  any generated files which use data provided as part of the 'Licensed
+  Material'.
+
+The files are provided without warranties, as described in the license.
+
+
+Files
+-----
+
+  CP_EIA-3528-21_Kemet-B.step
+  CP_Elec_6.3x7.7.step
+  CP_Radial_D5.0mm_P2.00mm.step
+  C_0402_1005Metric.step
+  C_0603_1608Metric.step
+  C_0805_2012Metric.step
+  C_1206_3216Metric.step
+  Crystal_HC49-4H_Vertical.step
+  Crystal_SMD_3225-4Pin_3.2x2.5mm.step
+  D_DO-35_SOD27_P7.62mm_Horizontal.step
+  D_DO-41_SOD81_P10.16mm_Horizontal.step
+  D_SMA.step
+  D_SMB.step
+  D_SMC.step
+  D_SOD-123.step
+  HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm.step
+  LED_0603_1608Metric.step
+  LED_D5.0mm.step
+  L_Changjiang_FXL1040.step
+  R_0402_1005Metric.step
+  R_0603_1608Metric.step
+  R_0805_2012Metric.step
+  R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step
+  SOIC-8_3.9x4.9mm_P1.27mm.step
+  SOT-223.step
+  SOT-23-5.step
+  SOT-23.step
+  TO-220-3_Vertical.step
+  TO-92_Inline.step
